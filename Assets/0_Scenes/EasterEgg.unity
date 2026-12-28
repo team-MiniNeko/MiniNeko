@@ -7422,7 +7422,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4880d281a4f84c6b8ada29bbed065ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneName: 
+  sceneName: Lobby
 --- !u!114 &2060885347 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6870282063937123337, guid: cb6750718b6584864b66dcd459e7cbb4, type: 3}
@@ -8015,7 +8015,7 @@ MonoBehaviour:
   HitSound: {fileID: 1689244851}
   HitEffect: {fileID: 1509147252}
   DamageText: {fileID: 1487416769882642056, guid: 735c30487e8f64203b352027b5636a6a, type: 3}
-  texture2d: {fileID: 0}
+  texture2d: {fileID: 7239377525733388068}
   portal: {fileID: 0}
   shield: {fileID: 0}
 --- !u!82 &7239377525733388094

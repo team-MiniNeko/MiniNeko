@@ -42,6 +42,7 @@ public class LichKingAttack : MonoBehaviour
     public GameObject voidBall2;
 
     private EnemyHealthScript LichHp;
+    [SerializeField] private GameObject hiddenEndingPortal;
     
     bool isRightWall;
 
@@ -75,11 +76,10 @@ public class LichKingAttack : MonoBehaviour
 
     private void Start()
     {
-            StartCoroutine(BossAttackLoop());
-            if(PlayerStatsManager.Instance.PlayerHeal == 0)
-                GetComponent<EnemyHealthScript>().portal = GameObject.Find("choportal");
-            else
-                GetComponent<EnemyHealthScript>().portal = GameObject.Find("Square");
+        if (PlayerStatsManager.Instance.PlayerHeal == 0 && hiddenEndingPortal != null)
+            LichHp.portal = hiddenEndingPortal;
+
+        StartCoroutine(BossAttackLoop());
     }
 
     private void Update()

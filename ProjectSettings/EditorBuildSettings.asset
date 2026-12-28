@@ -38,5 +38,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/0_Scenes/Hidden.unity
     guid: 82fc1afc3e84e4c10a344639e8e89028
+  - enabled: 1
+    path: Assets/0_Scenes/RealEnding.unity
+    guid: 2f2ff961d4c3f43b0b2ffcca77fe020b
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: f2996de2893920345a283f0675c536fd, type: 2}

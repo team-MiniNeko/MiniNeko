@@ -1523,6 +1523,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e516647f7f5eb481388881ca1cfe5a7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LichKingAttack
+  hiddenEndingPortal: {fileID: 659931972}
   Target: {fileID: 642462480}
   sword: {fileID: 805538550}
   crack: {fileID: 1637583164}

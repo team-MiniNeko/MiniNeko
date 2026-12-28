@@ -13,7 +13,6 @@ public class MapManager : MonoBehaviour
         if (!Instance)
         {
             Instance = this;
-            DontDestroyOnLoad(gameObject);
         }
         else
         {
@@ -22,6 +21,7 @@ public class MapManager : MonoBehaviour
     }
     private void Update()
     {
+        if (!fallenAngel) return;
         switch (fallenAngel.phase)
         {
             case 1:

@@ -7441,7 +7441,7 @@ MonoBehaviour:
   HitSound: {fileID: 761773148}
   HitEffect: {fileID: 0}
   DamageText: {fileID: 0}
-  texture2d: {fileID: 0}
+  texture2d: {fileID: 373386867}
   portal: {fileID: 0}
   shield: {fileID: 0}
 --- !u!50 &761773147

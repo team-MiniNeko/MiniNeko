@@ -169,7 +169,10 @@ public class EnemyHealthScript : MonoBehaviour
                 BFH = Health;
                 HealthText.text = $"{Health}/{StartHealth}";
             }
-            HPBar.localScale = new Vector3(HPBar.localScale.x + (((float)Health / (float)StartHealth) - HPBar.localScale.x) * Time.deltaTime * 100, 1f, 1f);
+            float fraction = StartHealth > 0 ? Mathf.Clamp01((float)Health / StartHealth) : 0f;
+            Vector3 scale = HPBar.localScale;
+            scale.x = Mathf.Lerp(scale.x, fraction, 100f * Time.deltaTime);
+            HPBar.localScale = scale;
             if (Time.time - lastchanged > 1){
                 if (HPBarEF.localScale.x - HPBar.localScale.x < 0.001f)
                 {
